@@ -1,0 +1,13 @@
+# Virtual Environment
+.venv/
+
+# MLflow
+mlruns/
+mlflow.db
+
+# Python
+__pycache__/
+*.pyc
+
+# Mac
+.DS_Store
